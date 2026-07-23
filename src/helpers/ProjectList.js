@@ -2,6 +2,7 @@
 import Proj1 from "../assets/greatIndia.png";
 import Proj2 from "../assets/e-mart.png";
 import Proj3 from "../assets/delicious-food.png";
+import Proj4 from "../assets/edusity.png";
 // import Proj5 from "../assets/AppStore.png";
 // import Proj5 from "../assets/proj5.jpg";
 // import Proj6 from "../assets/proj6.png";
@@ -43,6 +44,16 @@ export const ProjectList = [
     login:"",
     gitLink:"https://github.com/medidipeddisai-github/delicious-food"
   },
+   {
+    name: "Edusity",
+    image: Proj4,
+    description:"Developed a responsive educational website using React.js and Tailwind CSS, featuring a modern landing page, program showcase, university information, gallery, testimonials, and contact form with smooth scrolling and responsive navigation.",
+    skills: "Reactjs,javascript,CSS ,HTML",
+    link:"https://edusity-two-zeta.vercel.app",
+    login:"",
+    gitLink:"https://github.com/medidipeddisai-github/edusity"
+  },
+
   // {
   //   name: "App Store",
   //   image: Proj5,
