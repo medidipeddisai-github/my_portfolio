@@ -2,7 +2,7 @@ export const ExperienceData = [
   {
     title: "System Engineer",
     company: "Dha Code Designers Private Limited",
-    date: "Aug 2024 - Present",
+    date: "july 2023 - Present",
     description: [
       "Developing cross-platform mobile applications using Flutter and web applications using React.js.",
       "Designed reusable UI components and responsive user interfaces.",
@@ -15,18 +15,18 @@ export const ExperienceData = [
       "Collaborated with designers, backend developers, and project managers."
     ]
   },
-  {
-    title: "Web Developer Intern",
-    company: "Challa Groups",
-    date: "May 2024 - Jul 2024",
-    description: [
-      "Developed responsive web applications using HTML, CSS, and JavaScript.",
-      "Built dynamic web interfaces and improved UI components.",
-      "Worked on real-time web development projects with senior developers.",
-      "Implemented cross-browser compatible designs.",
-      "Optimized website performance and fixed frontend issues."
-    ]
-  },
+  // {
+  //   title: "Web Developer Intern",
+  //   company: "Challa Groups",
+  //   date: "May 2024 - Jul 2024",
+  //   description: [
+  //     "Developed responsive web applications using HTML, CSS, and JavaScript.",
+  //     "Built dynamic web interfaces and improved UI components.",
+  //     "Worked on real-time web development projects with senior developers.",
+  //     "Implemented cross-browser compatible designs.",
+  //     "Optimized website performance and fixed frontend issues."
+  //   ]
+  // },
   {
     title: "Operations Associate",
     company: "Devi Sea Foods Ltd",
